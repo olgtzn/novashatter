@@ -14,13 +14,19 @@ Sweep your cursor (or finger) over energy cores to shatter them, collect the cry
 
 ## Features
 
-• 65-node skill galaxy with 6 branches
-• 5 sector bosses: Shield Guardian, Golden Emperor, Storm Titan, Crimson Hydra, Void Sovereign
-• 10 permanent relics and 15 achievements
-• Antimatter prestige
-• Autopilot and auto-relaunch for idle farming
-• Procedural soundtrack and effects, no external audio files
-• Redesigned mobile interface with touch controls
+⚡ 65-node skill galaxy with 6 branches
+
+👹 5 sector bosses: Shield Guardian, Golden Emperor, Storm Titan, Crimson Hydra, Void Sovereign
+
+🏺 10 permanent relics and 15 achievements
+
+🌌 Antimatter prestige
+
+🤖 Autopilot and auto-relaunch for idle farming
+
+🎵 Procedural soundtrack and effects, no external audio files
+
+📱 Redesigned mobile interface with touch controls
 
 ## Latest version: v1.3
 
@@ -32,5 +38,6 @@ This game was built with AI assistance (Claude and Gemini). Feedback and bug rep
 
 ## Controls
 
-Mobile: drag your finger over the cores, tap a skill twice to upgrade.
-Desktop: move the mouse over the cores, click a skill to upgrade, SPACE to start a run, A to toggle Autopilot, ESC to return to the skill tree.
+**Mobile:** drag your finger over the cores, tap a skill twice to upgrade.
+
+**Desktop:** move the mouse over the cores, click a skill to upgrade, SPACE to start a run, A to toggle Autopilot, ESC to return to the skill tree.
